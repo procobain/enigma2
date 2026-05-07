@@ -30,4 +30,5 @@
 		<transponder frequency="12640000" symbol_rate="29890000" polarization="1" fec_inner="0" system="0" modulation="1" />
 		<transponder frequency="12660000" symbol_rate="29890000" polarization="0" fec_inner="7" system="0" modulation="1" />
 		<transponder frequency="12680000" symbol_rate="29890000" polarization="1" fec_inner="7" system="1" modulation="2" />
+	</sat>
 </satellites>
